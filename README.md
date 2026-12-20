@@ -1,10 +1,10 @@
 [![Deploy Databricks Asset Bundle](https://github.com/kleinnconrad/analytics.demo.levenshtein/actions/workflows/deploy_bundle.yml/badge.svg)](https://github.com/kleinnconrad/analytics.demo.levenshtein/actions/workflows/deploy_bundle.yml)
 
-# Address Matching with the Levenshtein Distance
+# Address matching with the Levenshtein Distance
 
 This repository is a demo and training project. It shows how the Levenshtein distance is used in master data management (MDM) to find duplicate company records across source systems, and how the result is evaluated. The pipeline runs locally and as a Databricks job.
 
-## Table of Contents
+## Table of contents
 * [Repository Structure](#repository-structure)
 * [Getting Started](#getting-started)
 * [Levenshtein Distance](#levenshtein-distance)
